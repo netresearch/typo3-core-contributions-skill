@@ -14,7 +14,7 @@ This document states what a user can expect from this repository in terms of sec
 | Commit message template | `assets/commit-template.txt` | Installed by the contributor as a Git commit template; plain text. |
 | Package metadata | `composer.json`, `plugin.json`, `.claude-plugin/plugin.json` | Read by Composer and by Claude Code when the skill is installed. |
 | Repository tooling | `.github/workflows/*.yml`, `tests/*.sh`, `evals/evals.json` | In this repository's CI and on contributors' machines. |
-| Local tooling | the root `scripts/verify-harness.sh`, `Build/` (pre-push hook and plugin-version check), `.pre-commit-config.yaml` | On contributors' machines; CI lints the `*.sh` scripts among them with ShellCheck (not `Build/hooks/pre-push`) and runs its own copies of the linters. |
+| Local tooling | `Build/` (pre-push hook and plugin-version check), `.pre-commit-config.yaml` | On contributors' machines; CI lints the `*.sh` scripts among them with ShellCheck (not `Build/hooks/pre-push`) and runs its own copies of the linters. |
 
 The scripts talk to three services of the TYPO3 project: `forge.typo3.org` (Redmine, `create-forge-issue.sh`, `query-forge-metadata.sh`), `git.typo3.org` (GitLab, `t3o-gitlab.py`) and `review.typo3.org` (Gerrit SSH, `verify-prerequisites.sh`, `setup-typo3-coredev.sh`). `setup-typo3-coredev.sh` also clones TYPO3 Core from GitHub and installs its Composer packages from Packagist through Core's `runTests.sh` (in a `ghcr.io/typo3/core-testing-*` container), falling back to `ddev composer install`. The repository runs no server and stores no data; the scripts keep no state beyond the files and Git configuration they are asked to write.
 
