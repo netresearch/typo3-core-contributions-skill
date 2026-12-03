@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # tests/setup-typo3-coredev.sh — exercises the TYPO3 setup step of
 # setup-typo3-coredev.sh without DDEV.

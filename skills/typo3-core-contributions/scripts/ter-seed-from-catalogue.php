@@ -1,6 +1,6 @@
 <?php
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 //
 // Builds SQL that seeds a local TER (extensions.typo3.org/ter, DDEV) from the
 // public catalogue, so that extension pages and the version form can be
