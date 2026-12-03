@@ -85,7 +85,13 @@ def token() -> str:
     return value
 
 
-def https_request(url: str, **kwargs: object) -> urllib.request.Request:
+def https_request(
+    url: str,
+    *,
+    data: bytes | None = None,
+    headers: dict[str, str] | None = None,
+    method: str | None = None,
+) -> urllib.request.Request:
     """Build a Request, refusing anything urllib would open besides http(s).
 
     urllib honours `file://`, so a url that reached here from an argument could
@@ -94,7 +100,7 @@ def https_request(url: str, **kwargs: object) -> urllib.request.Request:
     scheme = urllib.parse.urlsplit(url).scheme
     if scheme not in ("http", "https"):
         sys.exit(f"Refusing non-http(s) url: {url}")
-    return urllib.request.Request(url, **kwargs)  # type: ignore[arg-type]
+    return urllib.request.Request(url, data=data, headers=headers or {}, method=method)
 
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
