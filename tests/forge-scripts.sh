@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # tests/forge-scripts.sh — exercises create-forge-issue.sh and
 # query-forge-metadata.sh without touching forge.typo3.org.

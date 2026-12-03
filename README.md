@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # TYPO3 Core Contributions Skill
 
@@ -66,7 +66,7 @@ Ensure you have:
 
 ### Marketplace (Recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
@@ -346,7 +346,7 @@ In CI, `tests.yml` (Skill Tests) runs every `tests/**/*.sh` on each pull request
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -373,11 +373,11 @@ This project uses split licensing:
 
 See the individual license files for full terms.
 
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
+
 ## Author
 
 Created for use with Claude Code and TYPO3 Core contributions.
-
-Maintained by: Netresearch DTT GmbH
 
 ## Support
 
@@ -385,7 +385,3 @@ For issues or questions:
 - Open an issue in this repository
 - Reference official TYPO3 documentation
 - Test workflows on live Gerrit instance
-
----
-
-**Made with ❤️ for Open Source by [Netresearch](https://www.netresearch.de/)**
