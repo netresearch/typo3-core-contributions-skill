@@ -61,7 +61,7 @@ No Makefile or npm scripts. Key scripts live in `skills/typo3-core-contributions
 4. **Preserve Change-Id** — always amend commits to keep the Gerrit Change-Id
 5. **Analyze before coding** — understand the issue deeply before writing any fix
 6. **Fix ALL CI failures in one patchset** — do not iterate one failure at a time
-7. **Scope boundary** — this skill covers code contributions only; documentation contributions use [typo3-docs-skill](https://github.com/netresearch/typo3-docs-skill)
+7. **Scope boundary** — this skill covers code contributions only; documentation contributions use [typo3-docs-skill](https://github.com/lufox-digital/typo3-docs-skill)
 8. **Verify a write, never a status code** — on git.typo3.org a label write below Reporter answers HTTP 200 and drops the field; read the returned object back
 9. **Fingerprint live responses from t3o sites** — `extensions.typo3.org` is behind Anubis, which serves an HTTP 200 `text/html` challenge page to browser user agents
 
